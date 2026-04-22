@@ -1,0 +1,16 @@
+Лабортоная работа 1.
+Автор: Котова Е.А.
+Вариант 14, задание 14
+Задание: Генерация двоичных чисел от 1 до N с помощью очереди.
+Код:
+N = int(input())
+queue = ["1"]
+result = []                          # класс list (список)
+
+for i in range(N):
+    binary_num = queue.pop(0)        # O(n)
+    result.append(binary_num)
+    queue.append(binary_num + "0")   # O(1)
+    queue.append(binary_num + "1")   # O(1)
+
+print(result)
